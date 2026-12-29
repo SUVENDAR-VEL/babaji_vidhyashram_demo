@@ -1,0 +1,130 @@
+.site-footer {
+  background-color: var(--color-navy-deep);
+  color: var(--color-ink-inverse);
+  padding-block-start: clamp(3rem, 2.2rem + 3vw, 4.5rem);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  padding-block-end: 3rem;
+}
+
+@media (min-width: 48rem) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 0.8fr 1.2fr;
+    gap: 3rem;
+  }
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-block-end: 1rem;
+}
+
+.footer-emblem {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border-radius: 0.75rem;
+  background-color: var(--color-terracotta);
+  color: var(--color-ink-inverse);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.footer-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-ink-inverse);
+  margin-block-end: 0.15rem;
+}
+
+.footer-tagline {
+  font-size: var(--text-xs);
+  color: var(--color-gold-soft);
+  margin-block-end: 0;
+}
+
+.footer-desc {
+  color: rgba(251, 248, 243, 0.8);
+  font-size: var(--text-sm);
+  max-inline-size: 38ch;
+}
+
+.footer-affiliation {
+  font-size: var(--text-xs);
+  color: var(--color-gold-soft);
+  font-weight: 600;
+  margin-block-start: 0.5rem;
+}
+
+.footer-heading {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--color-ink-inverse);
+  margin-block-end: 1rem;
+}
+
+.footer-nav ul,
+.footer-contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footer-nav a,
+.footer-contact-list a {
+  color: rgba(251, 248, 243, 0.85);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  display: inline-block;
+  padding-block: 2px;
+}
+
+.footer-nav a:hover,
+.footer-contact-list a:hover {
+  color: var(--color-gold-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: rgba(251, 248, 243, 0.85);
+  font-size: var(--text-sm);
+}
+
+.footer-contact-list svg {
+  color: var(--color-gold-soft);
+  flex-shrink: 0;
+  margin-block-start: 0.2rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(251, 248, 243, 0.14);
+  padding-block: 1.25rem;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  font-size: var(--text-xs);
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(251, 248, 243, 0.7);
+}
